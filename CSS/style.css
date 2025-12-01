@@ -1,0 +1,10 @@
+*{
+    box-sizing: border-box;
+    padding: 0px;
+    
+}
+body{
+    background-color: black;
+    color: antiquewhite;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
